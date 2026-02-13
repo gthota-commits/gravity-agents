@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.4](https://github.com/first-fluke/oh-my-ag/compare/web-v0.1.3...web-v0.1.4) (2026-02-13)
+
+
+### Documentation
+
+* update promotional demo video with 6-agent /coordinate workflow ([3f4e016](https://github.com/first-fluke/oh-my-ag/commit/3f4e0168874bb952e453fd2a917880f84decea05))
+
 ## [0.1.3](https://github.com/first-fluke/oh-my-ag/compare/web-v0.1.2...web-v0.1.3) (2026-02-11)
 
 
